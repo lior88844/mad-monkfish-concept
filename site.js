@@ -22,13 +22,13 @@ document.documentElement.classList.add('js');
     const quiet = match.classList.contains('quiet');
     if (quiet) { sets = match.querySelector('div p').textContent; }
     else if (day === 3 || day === 4) { sets = 'Concert at 7 pm.'; start = at(19, 0); end = at(20, 30); }
-    else { sets = 'First set 6:30 pm, second set 8:30 pm.'; start = at(18, 30); end = at(22, 0); }
+    else { sets = '1st Show: 6:30pm. 2nd Show: 8:30pm.'; start = at(18, 30); end = at(22, 0); }
   } else if (day === 1 || day === 2) {
-    act = 'No music tonight';
-    sets = 'The kitchen is open until 10 pm. Jazz is back on Wednesday.';
+    act = 'No Music Tonight';
+    sets = '(Open for Business) Live jazz Wednesday through Sunday.';
   } else {
     act = 'Live jazz tonight';
-    sets = (day === 3 || day === 4) ? 'Ticketed concert at 7 pm.' : 'First set 6:30 pm, second set 8:30 pm.';
+    sets = (day === 3 || day === 4) ? 'Ticketed concert.' : '1st Show: 6:30pm. 2nd Show: 8:30pm.';
     start = (day === 3 || day === 4) ? at(19, 0) : at(18, 30);
     end = (day === 3 || day === 4) ? at(20, 30) : at(22, 0);
   }
