@@ -9,9 +9,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<meta property="og:title" content="The Mad Monkfish – redesign concept">
+<meta property="og:description" content="Sushi, ramen and two sets of jazz. An unofficial redesign concept.">
+<meta property="og:image" content="https://lior88844.github.io/mad-monkfish-concept/img/trumpet.jpg">
+<meta name="theme-color" content="#131111">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c4362c'/%3E%3Ctext x='16' y='24' font-family='Arial Black,Arial' font-weight='900' font-size='20' text-anchor='middle' fill='%23e3b04b'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#top">Skip to content</a>
 
 <p class="concept">Unofficial redesign concept, made as a pitch. This is not The Mad Monkfish's website: for real bookings go to <a href="https://www.themadmonkfish.com/">themadmonkfish.com</a>.</p>
 
@@ -30,6 +36,16 @@
 
 <!-- HERO -->
 <section class="hero">
+  <figure class="hero-pic">
+    <img src="img/trumpet.jpg" alt="A jazz trumpeter mid-solo, a drum kit behind him" width="1600" height="1200">
+      <!-- THE LIVE THING: tonight, worked out from the visitor's clock -->
+    <article class="tonight reveal" id="tonight" aria-live="polite">
+      <p class="t-date" data-t="date">Tonight</p>
+      <p class="t-act" data-t="act">See the week's line-up below.</p>
+      <p class="t-sets" data-t="sets">Sets at 6:30 and 8:30 pm, Friday to Sunday.</p>
+      <p class="t-count" data-t="count"></p>
+    </article>
+  </figure>
   <h1 class="reveal">Sushi, ramen and<br> two sets of jazz.</h1>
   <div class="hero-text">
     <p class="lede reveal">A pan-Asian kitchen with a 60-seat jazz room inside, on Mass Ave in Central Square. Live music Wednesday to Sunday.</p>
@@ -37,18 +53,7 @@
       <a class="btn" href="https://www.exploretock.com/themadmonkfish">Book the Jazz Room</a>
       <a class="link" href="https://www.toasttab.com/tsmonkfish/v2/online-order#!/">Order takeout</a>
     </div>
-
-    <!-- THE LIVE THING: tonight, worked out from the visitor's clock -->
-    <article class="tonight reveal" id="tonight" aria-live="polite">
-      <p class="t-date" data-t="date">Tonight</p>
-      <p class="t-act" data-t="act">See the week's line-up below.</p>
-      <p class="t-sets" data-t="sets">Sets at 6:30 and 8:30 pm, Friday to Sunday.</p>
-      <p class="t-count" data-t="count"></p>
-    </article>
   </div>
-  <figure class="hero-pic">
-    <img src="img/trumpet.jpg" alt="A jazz trumpeter mid-solo, a drum kit behind him" width="1600" height="1200">
-  </figure>
 </section>
 
 <!-- JAZZ PROGRAM -->
@@ -249,7 +254,7 @@
     <a class="btn btn-ink reveal" href="https://www.google.com/maps/search/524+Massachusetts+Avenue+Cambridge+MA+02139">Get directions</a>
   </div>
   <figure class="visit-pic reveal"><img src="img/above.jpg" alt="Central Square seen from above: Mass Ave, crosswalks and brick buildings" width="1600" height="1071" loading="lazy"></figure>
-  <figure class="visit-pic2 reveal"><img src="img/bus.jpg" alt="An MBTA bus marked Central crossing Massachusetts Avenue at night" width="1600" height="1067" loading="lazy"></figure>
+  <figure class="visit-pic2 reveal"><img src="img/bus.jpg" alt="An MBTA bus marked Central crossing Massachusetts Avenue at night" width="1600" height="1067"></figure>
 </section>
 
 </main>

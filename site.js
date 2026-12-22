@@ -81,3 +81,17 @@ document.documentElement.classList.add('js');
   }), { rootMargin: '0px 0px -8% 0px' });
   items.forEach(i => io.observe(i));
 })();
+
+/* ---- Navigation: mark the section on screen ---- */
+(function current() {
+  const links = [...document.querySelectorAll('.bar nav a')];
+  const map = new Map(links.map(a => [a.getAttribute('href').slice(1), a]));
+  const targets = [...map.keys()].map(id => document.getElementById(id)).filter(Boolean);
+  if (!('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    links.forEach(a => a.removeAttribute('aria-current'));
+    map.get(e.target.id).setAttribute('aria-current', 'true');
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  targets.forEach(t => io.observe(t));
+})();
