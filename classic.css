@@ -217,5 +217,4 @@ figure.reveal img { transition: transform 1.2s var(--ease); }
   .looks span { display: none; }
   .looks button, .looks a { padding: 10px 6px; flex: 1; justify-content: center; }
   .looks .long { display: none; }
-  .looks button, .looks a { text-transform: capitalize; }
 }
