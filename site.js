@@ -34,6 +34,9 @@ rows.forEach(r => { r.id = 'd-' + r.dataset.date; });
   svg.appendChild(lines);
   svg.appendChild(el('text', { x: 14, y: 82 }, G.clef));
 
+  const cards = document.createElement('ol');
+  cards.className = 'week-cards';
+  wrap.querySelector('.staff-wrap').after(cards);
   let todayIndex = 0;
   for (let i = 0; i < 7; i++) {
     const d = new Date(monday); d.setDate(monday.getDate() + i);
@@ -60,6 +63,12 @@ rows.forEach(r => { r.id = 'd-' + r.dataset.date; });
     dl.textContent = d.toLocaleDateString('en-US', { weekday: 'short', day: 'numeric' }) + (isToday ? ' · tonight' : '');
     if (isToday) { a.classList.add('today'); dl.classList.add('today'); }
     acts.appendChild(a); days.appendChild(dl);
+    const card = document.createElement('li');
+    card.className = (quiet ? 'quiet' : 'music') + (isToday ? ' today' : '');
+    card.innerHTML = `<span class="wc-day"></span><span class="wc-act"></span>`;
+    card.querySelector('.wc-day').textContent = d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }) + (isToday ? ' · tonight' : '');
+    card.querySelector('.wc-act').textContent = label || 'No Music Tonight';
+    cards.appendChild(card);
   }
   const end = X0 + 7 * W;
   svg.appendChild(el('line', { class: 'barline', x1: end, x2: end, y1: 34, y2: 98 }));
@@ -156,4 +165,19 @@ rows.forEach(r => { r.id = 'd-' + r.dataset.date; });
     map.get(e.target.id).setAttribute('aria-current', 'true');
   }), { rootMargin: '-45% 0px -50% 0px' });
   targets.forEach(t => io.observe(t));
+})();
+
+/* ---- Version switch for the pitch: same content, three looks ---- */
+(function looks() {
+  const root = document.documentElement;
+  const buttons = [...document.querySelectorAll('.looks [data-look]')];
+  const set = v => {
+    root.dataset.look = v;
+    buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.look === v)));
+    try { localStorage.setItem('mm-look', v); } catch (e) {}
+    const u = new URL(location.href); u.searchParams.set('look', v); history.replaceState(null, '', u);
+    dispatchEvent(new Event('resize'));
+  };
+  buttons.forEach(b => b.addEventListener('click', () => set(b.dataset.look)));
+  set(root.dataset.look || 'sheet');
 })();

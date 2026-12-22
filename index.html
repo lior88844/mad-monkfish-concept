@@ -8,7 +8,7 @@
 <meta name="description" content="An unofficial redesign concept for The Mad Monkfish, Central Square, Cambridge.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&family=Rozha+One&family=Alfa+Slab+One&display=swap" rel="stylesheet">
 <link rel="preload" href="fonts/PetalumaScript.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/Petaluma.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:title" content="The Mad Monkfish – redesign concept">
@@ -16,7 +16,9 @@
 <meta property="og:image" content="https://lior88844.github.io/mad-monkfish-concept/img/mm-sushi.jpg">
 <meta name="theme-color" content="#e3b04b">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="themes.css?v=3">
+<script>(function(){var q=new URLSearchParams(location.search).get("look"),v=q||localStorage.getItem("mm-look")||"sheet";if(!/^(sheet|banquette|poster)$/.test(v))v="sheet";document.documentElement.dataset.look=v;})();</script>
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
@@ -295,6 +297,13 @@
   </div>
 </footer>
 
-<script src="site.js?v=10"></script>
+<div class="looks" role="group" aria-label="Design version for the pitch">
+  <span>Version</span>
+  <button type="button" data-look="sheet">Lead sheet</button>
+  <button type="button" data-look="banquette">Red banquette</button>
+  <button type="button" data-look="poster">Gig poster</button>
+</div>
+
+<script src="site.js?v=11"></script>
 </body>
 </html>

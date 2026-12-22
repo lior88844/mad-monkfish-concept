@@ -1,0 +1,164 @@
+/* Three looks for the pitch. The lead sheet lives in style.css;
+   the red banquette and the gig poster restyle the same page. */
+
+/* ---- the switch ---- */
+.looks { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 40; display: flex; align-items: center; gap: 4px; padding: 6px; background: #111; color: #fff; border-radius: 999px; box-shadow: 0 10px 30px -8px rgba(0, 0, 0, .55); font: 600 14px/1 var(--text); }
+.looks span { padding: 0 10px 0 12px; opacity: .7; }
+.looks button { font: inherit; color: #fff; background: transparent; border: 0; border-radius: 999px; padding: 11px 16px; min-height: 40px; cursor: pointer; transition: background .2s; white-space: nowrap; }
+.looks button:hover { background: rgba(255, 255, 255, .14); }
+.looks button[aria-pressed="true"] { background: #fff; color: #111; }
+.foot { padding-bottom: 110px; }
+@media (max-width: 640px) {
+  .looks { left: 8px; right: 8px; transform: none; bottom: 10px; justify-content: space-between; font-size: 13px; }
+  .looks span { display: none; }
+  .looks button { padding: 10px 10px; flex: 1; }
+}
+
+.week-cards { display: none; list-style: none; }
+
+/* ---- shared by the two other looks ---- */
+[data-look="banquette"] .staff-wrap, [data-look="poster"] .staff-wrap,
+[data-look="banquette"] .tempo, [data-look="poster"] .tempo,
+[data-look="banquette"] .fine, [data-look="poster"] .fine { display: none; }
+[data-look="banquette"] .week-cards, [data-look="poster"] .week-cards { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 12px; margin: 8px 0 44px; }
+[data-look="banquette"] h1, [data-look="poster"] h1 { white-space: normal; }
+[data-look="banquette"] .page, [data-look="poster"] .page { color: #17120f; }
+[data-look="banquette"] .page .tabs button, [data-look="poster"] .page .tabs button { color: #17120f; }
+[data-look="banquette"] .tabs, [data-look="poster"] .tabs { border-color: #17120f; }
+@media (max-width: 1000px) {
+  [data-look="banquette"] .week-cards, [data-look="poster"] .week-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  [data-look="banquette"] .week-cards, [data-look="poster"] .week-cards { grid-template-columns: 1fr 1fr; }
+}
+
+/* =========================================================
+   RED BANQUETTE – the room itself: their tufted leather,
+   honey-oak tables, brass. A supper-club serif.
+   ========================================================= */
+[data-look="banquette"] {
+  --gold: #3d0b0e;          /* ground: oxblood leather in shadow */
+  --gold-deep: #2c0709;
+  --ink: #f3e3c3;           /* text: warm cream */
+  --ink-soft: #d9c39a;
+  --paper: #fbf3e2;
+  --red: #c9a25a;           /* brass */
+  --hand: "Rozha One", Georgia, serif;
+}
+[data-look="banquette"] body { background: var(--gold); }
+[data-look="banquette"] .concept { background: #1a0405; color: var(--red); }
+[data-look="banquette"] .bar { background: #2a0608; box-shadow: 0 1px 0 rgba(201, 162, 90, .55); }
+[data-look="banquette"] .mark img { filter: invert(1) sepia(1) saturate(3) hue-rotate(5deg) brightness(.85); }
+[data-look="banquette"] .bar nav a::after, [data-look="banquette"] .tabs button::after { border-radius: 0; border-width: 0 0 2px; transform: none; inset: auto 10px 0; }
+[data-look="banquette"] .btn { background: var(--red); color: #2a0608; border-radius: 999px; }
+[data-look="banquette"] .btn:hover { background: var(--ink); color: #2a0608; }
+[data-look="banquette"] .sheet { background: linear-gradient(rgba(42, 6, 8, .62), rgba(42, 6, 8, .9)), url("img/leather2.jpg") center / cover; }
+[data-look="banquette"] h1 { font-size: clamp(56px, 8vw, 132px); line-height: 1; letter-spacing: -0.01em; }
+[data-look="banquette"] .composer { color: var(--red); }
+[data-look="banquette"] .week-cards li { border: 1.5px solid rgba(201, 162, 90, .7); border-radius: 10px; padding: 14px 14px 16px; background: rgba(26, 4, 5, .45); min-height: 112px; display: flex; flex-direction: column; gap: 8px; }
+[data-look="banquette"] .wc-day { font-size: 13px; font-weight: 700; color: var(--red); }
+[data-look="banquette"] .wc-act { font-family: var(--hand); font-size: 19px; line-height: 1.15; }
+[data-look="banquette"] .week-cards .quiet { opacity: .6; }
+[data-look="banquette"] .week-cards .today { background: var(--red); color: #2a0608; opacity: 1; }
+[data-look="banquette"] .week-cards .today .wc-day { color: #2a0608; }
+[data-look="banquette"] .tonight-line b, [data-look="banquette"] .jazz h2, [data-look="banquette"] .menu h2, [data-look="banquette"] .visit h2, [data-look="banquette"] .room h2 { letter-spacing: -0.01em; }
+[data-look="banquette"] .band img { filter: saturate(.9) contrast(1.05); }
+[data-look="banquette"] .row { border-color: rgba(201, 162, 90, .45); }
+[data-look="banquette"] .d { border: 0; border-radius: 50%; aspect-ratio: 1; display: grid; place-content: center; background: var(--red); color: #2a0608; transform: none; width: 96px; }
+[data-look="banquette"] .row.quiet .d { background: transparent; border: 1.5px solid rgba(201, 162, 90, .6); color: var(--ink-soft); }
+[data-look="banquette"] .row.big .d, [data-look="banquette"] .row.is-tonight .d { background: var(--ink); color: #2a0608; }
+[data-look="banquette"] .row.is-tonight h3 { color: var(--red); }
+[data-look="banquette"] .room { background: #f3e3c3; color: #3d0b0e; }
+[data-look="banquette"] .room-text p, [data-look="banquette"] .facts dd { color: #4f1a1c; }
+[data-look="banquette"] .menu { background: #2c0709 url("img/leather2.jpg") center / cover; background-blend-mode: multiply; }
+[data-look="banquette"] .page { border-radius: 4px; }
+[data-look="banquette"] .panel h3 { color: #8a1c1f; }
+[data-look="banquette"] .tabs button[aria-selected="true"] { color: #8a1c1f; }
+[data-look="banquette"] .tabs button::after { border-color: #8a1c1f; }
+[data-look="banquette"] .dish i { color: #8a1c1f; }
+[data-look="banquette"] .menu-pics figure, [data-look="banquette"] .room-pic, [data-look="banquette"] .room-pic2, [data-look="banquette"] .visit-pic, [data-look="banquette"] .visit-pic2 { border-radius: 6px; overflow: hidden; }
+[data-look="banquette"] .hours th, [data-look="banquette"] .hours td { border-color: rgba(201, 162, 90, .45); }
+[data-look="banquette"] .foot { background: #1a0405; color: var(--red); }
+[data-look="banquette"] .foot-line { color: var(--ink); }
+
+/* =========================================================
+   GIG POSTER – a Central Square wall of pasted posters:
+   slab woodtype, three inks, newsprint.
+   ========================================================= */
+[data-look="poster"] {
+  --gold: #f1ebdd;          /* newsprint */
+  --gold-deep: #e6dcc6;
+  --ink: #141414;
+  --ink-soft: #4a4a4a;
+  --paper: #fffdf6;
+  --red: #d9392b;
+  --blue: #1d3f8f;
+  --yel: #f2c12e;
+  --wall: #2a2826;
+  --hand: "Alfa Slab One", Rockwell, serif;
+}
+[data-look="poster"] .concept { background: var(--yel); color: var(--ink); }
+[data-look="poster"] .concept a { color: var(--ink); }
+[data-look="poster"] .bar { background: var(--wall); color: #fff; box-shadow: none; }
+[data-look="poster"] .mark img { filter: invert(1); }
+[data-look="poster"] .bar nav a { font-size: 19px; text-transform: uppercase; }
+[data-look="poster"] .bar nav a::after { border-radius: 0; border: 0; background: var(--yel); inset: auto 10px 2px; height: 4px; transform: none; }
+[data-look="poster"] .btn { background: var(--red); color: #fff; text-transform: uppercase; font-size: 19px; }
+[data-look="poster"] .btn-big { font-size: 24px; }
+[data-look="poster"] .btn:hover { background: var(--blue); }
+[data-look="poster"] .link { font-size: 22px; text-transform: uppercase; }
+[data-look="poster"] .sheet { background: var(--wall); color: #fff; padding-top: clamp(36px, 4vw, 64px); }
+[data-look="poster"] .title-block { background: var(--yel); color: var(--ink); padding: clamp(20px, 3vw, 44px); transform: rotate(-1deg); box-shadow: 0 14px 30px -16px rgba(0, 0, 0, .7); }
+[data-look="poster"] h1 { font-size: clamp(52px, 7.6vw, 124px); line-height: .9; text-transform: uppercase; letter-spacing: -0.01em; }
+[data-look="poster"] .composer { font-family: var(--text); font-weight: 800; text-transform: uppercase; font-size: clamp(15px, 1.2vw, 19px); }
+[data-look="poster"] .week { margin-top: 44px; }
+[data-look="poster"] .week-cards li { padding: 16px 14px 18px; min-height: 150px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; color: #fff; box-shadow: 0 12px 24px -14px rgba(0, 0, 0, .8); }
+[data-look="poster"] .week-cards li:nth-child(3n+1) { background: var(--red); transform: rotate(-1.6deg); }
+[data-look="poster"] .week-cards li:nth-child(3n+2) { background: var(--blue); transform: rotate(1.2deg); }
+[data-look="poster"] .week-cards li:nth-child(3n) { background: var(--paper); color: var(--ink); transform: rotate(-.6deg); }
+[data-look="poster"] .week-cards .quiet { background: #4a4744 !important; color: #cfc8bc !important; }
+[data-look="poster"] .week-cards .today { outline: 5px solid var(--yel); outline-offset: 4px; }
+[data-look="poster"] .wc-day { font-weight: 800; font-size: 13px; text-transform: uppercase; }
+[data-look="poster"] .wc-act { font-family: var(--hand); font-size: clamp(17px, 1.4vw, 22px); line-height: 1.05; text-transform: uppercase; }
+[data-look="poster"] .tonight-line b { text-transform: uppercase; color: var(--yel); }
+[data-look="poster"] .jazz h2, [data-look="poster"] .menu h2, [data-look="poster"] .visit h2, [data-look="poster"] .room h2 { text-transform: uppercase; font-size: clamp(44px, 6vw, 96px); line-height: .92; }
+[data-look="poster"] .row { border-width: 4px; }
+[data-look="poster"] .d { border: 0; background: var(--red); color: #fff; transform: rotate(-2deg); }
+[data-look="poster"] .row:nth-child(2n) .d { background: var(--blue); transform: rotate(1.5deg); }
+[data-look="poster"] .row.quiet .d { background: #8d877d; }
+[data-look="poster"] .row.big .d, [data-look="poster"] .row.is-tonight .d { background: var(--yel); color: var(--ink); }
+[data-look="poster"] .row h3 { text-transform: uppercase; font-size: clamp(24px, 2.5vw, 38px); }
+[data-look="poster"] .book { font-size: 19px; text-transform: uppercase; }
+[data-look="poster"] .room { background: var(--blue); color: #fff; }
+[data-look="poster"] .room-text p, [data-look="poster"] .facts dd { color: #dfe6f7; }
+[data-look="poster"] .facts dt { color: var(--yel); }
+[data-look="poster"] .menu { background: var(--wall); }
+[data-look="poster"] .menu-head { color: #fff; }
+[data-look="poster"] .page { position: relative; transform: rotate(-.4deg); }
+[data-look="poster"] .page::before, [data-look="poster"] .page::after { content: ""; position: absolute; top: -14px; width: 120px; height: 30px; background: rgba(242, 193, 46, .85); }
+[data-look="poster"] .page::before { left: 40px; transform: rotate(-4deg); }
+[data-look="poster"] .page::after { right: 40px; transform: rotate(3deg); }
+[data-look="poster"] .tabs button { font-size: 16px; text-transform: uppercase; }
+[data-look="poster"] .tabs button::after { border-radius: 0; border: 0; background: var(--yel); inset: auto 8px 4px; height: 8px; transform: none; z-index: -1; }
+[data-look="poster"] .tabs button { z-index: 0; }
+[data-look="poster"] .tabs button[aria-selected="true"] { color: var(--ink); }
+[data-look="poster"] .panel h3 { text-transform: uppercase; font-size: clamp(26px, 2.6vw, 38px); }
+[data-look="poster"] .menu-pics figure { box-shadow: 0 12px 24px -14px rgba(0, 0, 0, .8); }
+[data-look="poster"] .menu-pics figure:nth-child(odd) { transform: rotate(-1deg); }
+[data-look="poster"] .menu-pics figure:nth-child(even) { transform: rotate(1deg); }
+[data-look="poster"] .address { text-transform: uppercase; font-size: clamp(22px, 2.2vw, 32px); }
+[data-look="poster"] .hours caption { text-transform: uppercase; font-size: 22px; }
+[data-look="poster"] .foot { background: var(--wall); color: var(--yel); }
+[data-look="poster"] .foot-line { text-transform: uppercase; font-size: clamp(36px, 5vw, 80px); max-width: 18ch; }
+[data-look="poster"] .credits { color: #cfc8bc; }
+@media (max-width: 640px) {
+  [data-look="poster"] .bar nav a { font-size: 15px; }
+  [data-look="poster"] h1 { font-size: 13vw; }
+  [data-look="poster"] .row h3 { font-size: 22px; }
+  [data-look="banquette"] h1 { font-size: 15vw; }
+  [data-look="banquette"] .d { width: 74px; }
+  [data-look="banquette"] .mark span, [data-look="poster"] .mark span { font-size: 16px; }
+  [data-look="banquette"] .bar .btn, [data-look="poster"] .bar .btn { font-size: 15px; padding-inline: 10px; }
+  [data-look="poster"] .mark span { font-size: 14px; }
+  [data-look="poster"] .mark img { height: 22px; }
+}
