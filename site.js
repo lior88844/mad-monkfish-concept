@@ -69,6 +69,7 @@ rows.forEach(r => { r.id = 'd-' + r.dataset.date; });
   const place = () => {
     const w = wrap.querySelector('.staff-inner').getBoundingClientRect().width;
     fish.style.setProperty('--to', `${((X0 + todayIndex * W + W / 2) / 1400) * w}px`);
+    fish.style.setProperty('--end', `${w}px`);
   };
   place();
   addEventListener('resize', place);

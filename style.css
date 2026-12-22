@@ -84,8 +84,9 @@ h1 { font-size: clamp(56px, 8.4vw, 136px); line-height: .9; white-space: nowrap;
 .acts a:hover { text-decoration: underline; }
 .days li { font-size: clamp(16px, 1.3vw, 21px); padding-top: 4px; }
 .days .today, .acts .today { color: var(--red); }
-.swim { position: absolute; top: calc(100% + 8px); left: 0; width: clamp(96px, 8vw, 124px); transform: translateX(calc(var(--to, 50%) - 30%)); transition: transform 2.2s var(--ease); pointer-events: none; }
-.swim.away { transform: translateX(calc(100vw + 40px)); transition: none; }
+.swim { position: absolute; top: calc(100% + 8px); left: 0; width: clamp(96px, 8vw, 124px); transform: translateX(calc(var(--to, 50%) - 30%)); transition: transform 2.2s var(--ease), opacity .5s; pointer-events: none; }
+.swim.away { transform: translateX(calc(var(--end, 0px) - 100%)); opacity: 0; transition: none; }
+.swim { opacity: 1; }
 .tonight-line { font-size: var(--t-lead); max-width: 60ch; }
 .tonight-line + .lede { margin-top: 20px; max-width: 52ch; }
 .tonight-line b { font-size: var(--t-m); line-height: 1; display: block; margin-bottom: 6px; }
