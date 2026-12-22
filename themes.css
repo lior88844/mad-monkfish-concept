@@ -1,18 +1,21 @@
 /* Three looks for the pitch. The lead sheet lives in style.css;
    the red banquette and the gig poster restyle the same page. */
 
-/* ---- the switch ---- */
-.looks { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 40; display: flex; align-items: center; gap: 4px; padding: 6px; background: #111; color: #fff; border-radius: 999px; box-shadow: 0 10px 30px -8px rgba(0, 0, 0, .55); font: 600 14px/1 var(--text); }
+/* ---- switch between design versions (for the pitch) ---- */
+.looks { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 40; display: flex; align-items: center; gap: 4px; padding: 6px; background: #111; color: #fff; border-radius: 999px; box-shadow: 0 10px 30px -8px rgba(0, 0, 0, .55); font: 600 14px/1 "Archivo", system-ui, sans-serif; font-stretch: 100%; text-transform: none; letter-spacing: 0; }
 .looks span { padding: 0 10px 0 12px; opacity: .7; }
-.looks button { font: inherit; color: #fff; background: transparent; border: 0; border-radius: 999px; padding: 11px 16px; min-height: 40px; cursor: pointer; transition: background .2s; white-space: nowrap; }
-.looks button:hover { background: rgba(255, 255, 255, .14); }
-.looks button[aria-pressed="true"] { background: #fff; color: #111; }
+.looks button, .looks a { font: inherit; color: #fff; background: transparent; border: 0; border-radius: 999px; padding: 11px 16px; min-height: 40px; display: inline-flex; align-items: center; cursor: pointer; text-decoration: none; transition: background .2s; white-space: nowrap; }
+.looks button:hover, .looks a:hover { background: rgba(255, 255, 255, .14); }
+.looks [aria-pressed="true"], .looks [aria-current="page"] { background: #fff; color: #111; }
 .foot { padding-bottom: 110px; }
 @media (max-width: 640px) {
-  .looks { left: 8px; right: 8px; transform: none; bottom: 10px; justify-content: space-between; font-size: 13px; }
+  .looks { left: 6px; right: 6px; transform: none; bottom: 10px; justify-content: space-between; gap: 2px; font-size: 12px; }
   .looks span { display: none; }
-  .looks button { padding: 10px 10px; flex: 1; }
+  .looks button, .looks a { padding: 10px 6px; flex: 1; justify-content: center; }
+  .looks .long { display: none; }
+  .looks button, .looks a { text-transform: capitalize; }
 }
+.looks b { font-weight: inherit; }
 
 .week-cards { display: none; list-style: none; }
 
