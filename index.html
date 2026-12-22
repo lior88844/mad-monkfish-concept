@@ -8,13 +8,15 @@
 <meta name="description" content="An unofficial redesign concept for The Mad Monkfish, Central Square, Cambridge.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/PetalumaScript.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Petaluma.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:title" content="The Mad Monkfish – redesign concept">
-<meta property="og:description" content="Sushi, ramen and two sets of jazz. An unofficial redesign concept.">
-<meta property="og:image" content="https://lior88844.github.io/mad-monkfish-concept/img/trumpet.jpg">
-<meta name="theme-color" content="#131111">
+<meta property="og:description" content="Pan-Asian Restaurant &amp; Live Jazz Venue in Central Square, Cambridge. An unofficial redesign concept.">
+<meta property="og:image" content="https://lior88844.github.io/mad-monkfish-concept/img/mm-sushi.jpg">
+<meta name="theme-color" content="#e3b04b">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
@@ -22,47 +24,57 @@
 <p class="concept">Unofficial redesign concept, made as a pitch. This is not The Mad Monkfish's website: for real bookings go to <a href="https://www.themadmonkfish.com/">themadmonkfish.com</a>.</p>
 
 <header class="bar">
-  <a class="mark" href="#top" aria-label="The Mad Monkfish, back to top"><img src="img/logo-white.png" alt="The Mad Monkfish – Sushi &amp; Asian Fusion" width="700" height="414"></a>
+  <a class="mark" href="#top"><img src="img/fish-ink.png" alt="" width="900" height="305"><span>The Mad Monkfish</span></a>
   <nav aria-label="Main">
     <a href="#tonight">Tonight</a>
     <a href="#jazz">Jazz</a>
     <a href="#menu">Menu</a>
     <a href="#visit">Visit</a>
   </nav>
-  <a class="btn btn-small" href="https://www.exploretock.com/themadmonkfish">Reserve</a>
+  <a class="btn" href="https://www.exploretock.com/themadmonkfish">Reserve</a>
 </header>
 
 <main id="top">
 
-<!-- HERO -->
-<section class="hero">
-  <figure class="hero-pic">
-    <img src="img/trumpet.jpg" alt="A jazz trumpeter mid-solo, a drum kit behind him" width="1600" height="1200">
-      <!-- THE LIVE THING: tonight, worked out from the visitor's clock -->
-    <article class="tonight reveal" id="tonight" aria-live="polite">
-      <p class="t-date" data-t="date">Tonight</p>
-      <p class="t-act" data-t="act">See the week's line-up below.</p>
-      <p class="t-sets" data-t="sets">Sets at 6:30 and 8:30 pm, Friday to Sunday.</p>
-      <p class="t-count" data-t="count"></p>
-    </article>
-  </figure>
-  <h1 class="reveal">The Mad Monkfish</h1>
-  <div class="hero-text">
-    <p class="lede reveal">Pan-Asian Restaurant &amp; Live Jazz Venue in Central Square, Cambridge. Sushi, Thai, ramen, and Boston’s top jazz performers — five nights a week, under one roof.</p>
-    <div class="actions reveal">
-      <a class="btn" href="https://www.exploretock.com/themadmonkfish">Reservations</a>
+<!-- THE SHEET: title block + this week as seven bars -->
+<section class="sheet">
+  <div class="title-block">
+    <h1>The Mad Monkfish</h1>
+    <p class="composer">Sushi &amp; Asian Fusion<br>524 Massachusetts Avenue, Central Square</p>
+  </div>
+
+  <div class="week" id="tonight" aria-labelledby="week-title">
+    <p class="tempo" id="week-title">Live Jazz! Wednesday through Sunday</p>
+    <div class="staff-wrap">
+      <div class="staff-inner">
+        <ol class="acts" aria-hidden="true"></ol>
+        <svg class="staff" viewBox="0 0 1400 130" role="img" aria-label="This week on a music staff: a note for every night with music, a rest for every night without"></svg>
+        <ol class="days"></ol>
+        <img class="swim" src="img/fish-ink.png" alt="" width="900" height="305">
+      </div>
+    </div>
+  </div>
+
+  <div class="sheet-foot">
+    <div>
+      <p class="tonight-line" aria-live="polite"><b data-t="act">See the Jazz Schedule below.</b> <span data-t="sets">1st Show: 6:30pm to 8:15pm. 2nd Show: 8:30pm to 10pm.</span> <span class="count" data-t="count"></span></p>
+      <p class="lede">Pan-Asian Restaurant &amp; Live Jazz Venue in Central Square, Cambridge. Sushi, Thai, ramen, and Boston’s top jazz performers — five nights a week, under one roof.</p>
+    </div>
+    <div class="actions">
+      <a class="btn btn-big" href="https://www.exploretock.com/themadmonkfish">Reservations</a>
       <a class="link" href="https://www.toasttab.com/tsmonkfish/v2/online-order#!/">Order Online</a>
     </div>
   </div>
 </section>
 
-<!-- JAZZ PROGRAM -->
+<figure class="band"><img src="img/trumpet.jpg" alt="A jazz trumpeter mid-solo, a drum kit behind him" width="1600" height="1200"></figure>
+
+<!-- JAZZ SCHEDULE -->
 <section class="jazz" id="jazz">
   <div class="jazz-head">
     <h2 class="reveal">Jazz Schedule</h2>
     <div class="reveal"><p>Live Jazz! Fridays, Saturdays &amp; Sundays (We have ticketed concerts on Wednesdays &amp; Thursdays.) 1st Show: 6:30pm to 8:15pm. 2nd Show: 8:30pm to 10pm.</p><p>A $5 reservation fee secures your seat in advance. NOTE: ALL RESERVATIONS FOR THE JAZZ ROOM MUST BE MADE ONLINE.</p></div>
   </div>
-
   <ol class="program">
     <li class="row reveal" data-date="2026-12-23">
       <p class="d"><b>23</b> Dec<br>Wed</p>
@@ -103,12 +115,10 @@
       <a class="book" href="https://www.exploretock.com/themadmonkfish">Book</a>
     </li>
   </ol>
-
 </section>
 
 <!-- THE ROOM -->
 <section class="room">
-  <figure class="room-pic reveal"><img src="img/club.jpg" alt="A small jazz club at night: grand piano, low lamps, close tables" width="1600" height="1200" loading="lazy"></figure>
   <div class="room-text">
     <h2 class="reveal">The Jazz Baroness Room</h2>
     <p class="reveal">Wednesday through Sunday evenings, Boston and Cambridge’s finest jazz performers take the stage in The Jazz Baroness Room — an intimate 60-seat live music venue at the heart of the restaurant. One of the best spots in Greater Boston to catch serious live jazz alongside exceptional pan-Asian food.</p>
@@ -118,17 +128,19 @@
       <div><dt>5</dt><dd>nights a week</dd></div>
     </dl>
   </div>
+  <figure class="room-pic reveal"><img src="img/club.jpg" alt="A small jazz club at night: grand piano, low lamps, close tables" width="1600" height="1200" loading="lazy"></figure>
   <figure class="room-pic2 reveal"><img src="img/mm-boat.jpg" alt="Sushi boats being plated at The Mad Monkfish sushi bar" width="1400" height="1867" loading="lazy"></figure>
 </section>
 
-<!-- MENU -->
+<!-- MENU: a page from the book -->
 <section class="menu" id="menu">
   <div class="menu-head">
     <h2 class="reveal">Food &amp; Menu</h2>
     <p class="reveal">The Mad Monkfish serves sushi, Thai cuisine, ramen, and other Pan-Asian specialties in Central Square, Cambridge. Our menu ranges from sashimi and specialty maki to curries, noodles, rice dishes, and house favorites, with lunch, dinner, takeout, and delivery options.</p>
   </div>
-
-  <div class="tabs" role="tablist" aria-label="Menu sections">
+  <div class="menu-body">
+    <div class="page">
+      <div class="tabs" role="tablist" aria-label="Menu sections">
     <button role="tab" aria-selected="true" data-tab="notes">Opening Notes</button>
     <button role="tab" data-tab="soups">Warm-Up Soups</button>
     <button role="tab" data-tab="green">The Green Set</button>
@@ -139,9 +151,7 @@
     <button role="tab" data-tab="rice">Rice Rhythms</button>
     <button role="tab" data-tab="curry">Curry Variations</button>
   </div>
-
-  <div class="menu-body">
-    <div class="panels">
+      <div class="panels">
       <section class="panel" data-panel="notes" aria-label="Opening Notes – Zensai">
         <h3>Opening Notes – Zensai</h3>
         <ul class="dishes">
@@ -238,6 +248,8 @@
         </ul>
       </section>
     </div>
+      <p class="menu-foot">The Mad Monkfish Dinner Menu. 18% Gratuity will be added for parties of six (6) or more, 20% Gratuity will be added for parties of ten (10) or more.</p>
+    </div>
     <div class="menu-pics">
       <figure class="reveal"><img src="img/mm-sushi.jpg" alt="Sushi and sashimi plate with a maki roll, wasabi and ginger" width="1400" height="1120" loading="lazy"></figure>
       <figure class="reveal"><img src="img/mm-ramen.jpg" alt="A bowl of ramen with sliced radish and tobiko" width="1400" height="1120" loading="lazy"></figure>
@@ -247,15 +259,14 @@
       <figure class="reveal"><img src="img/mm-poke.jpg" alt="A tuna poke bowl with chopsticks" width="1400" height="1120" loading="lazy"></figure>
     </div>
   </div>
-  <p class="menu-foot">The Mad Monkfish Dinner Menu. 18% Gratuity will be added for parties of six (6) or more, 20% Gratuity will be added for parties of ten (10) or more.</p>
 </section>
 
 <!-- VISIT -->
 <section class="visit" id="visit">
   <div class="visit-text">
     <h2 class="reveal">Visit Us</h2>
-    <p class="reveal">The Mad Monkfish is about sharing stories—stories about ideas and history, culture and the things we create. Come visit us!</p>
     <p class="address reveal">524 Massachusetts Avenue,<br>(Central Square) Cambridge, MA 02139</p>
+    <p class="reveal">The Mad Monkfish is about sharing stories—stories about ideas and history, culture and the things we create. Come visit us!</p>
     <table class="hours reveal">
       <caption>Hours</caption>
       <tr><th scope="row">Monday - Thursday</th><td>11:30 AM - 10:00 PM</td></tr>
@@ -265,25 +276,25 @@
     </table>
     <p class="reveal">On-Street Parking. Additional parking at Green Street Garage. Available parking at public parking lot next to H-Mart–at the corner of Norfolk Street and Bishop Allen Drive.</p>
     <p class="contact reveal"><a href="tel:+16174412116">617-441-2116</a><br><a href="mailto:hello@themadmonkfish.com">hello@themadmonkfish.com</a></p>
-    <a class="btn btn-ink reveal" href="https://www.google.com/maps/search/524+Massachusetts+Avenue+Cambridge+MA+02139">Get Directions</a>
+    <a class="btn reveal" href="https://www.google.com/maps/search/524+Massachusetts+Avenue+Cambridge+MA+02139">Get Directions</a>
   </div>
   <figure class="visit-pic reveal"><img src="img/above.jpg" alt="Central Square seen from above: Mass Ave, crosswalks and brick buildings" width="1600" height="1071" loading="lazy"></figure>
-  <figure class="visit-pic2 reveal"><img src="img/bus.jpg" alt="An MBTA bus marked Central crossing Massachusetts Avenue at night" width="1600" height="1067"></figure>
+  <figure class="visit-pic2 reveal"><img src="img/bus.jpg" alt="An MBTA bus marked Central crossing Massachusetts Avenue at night" width="1600" height="1067" loading="lazy"></figure>
 </section>
 
 </main>
 
 <footer class="foot">
-  <img class="foot-logo" src="img/logo-gold.png" alt="" width="1200" height="444" loading="lazy">
-  <p class="foot-name">The Mad Monkfish</p>
+  <div class="fine" aria-hidden="true"><span>Fine</span></div>
+  <img class="foot-logo" src="img/logo-white.png" alt="The Mad Monkfish – Sushi &amp; Asian Fusion" width="700" height="414" loading="lazy">
   <p class="foot-line">Our fish is so fresh, it blows its own horn!</p>
   <div class="foot-cols">
-    <p><a href="https://www.exploretock.com/themadmonkfish">Reservations</a><br><a href="https://www.toasttab.com/tsmonkfish/v2/online-order#!/">Order online</a><br><a href="https://www.themadmonkfish.com/">Official site</a></p>
-    <p class="credits">Logo and food photos: The Mad Monkfish, from themadmonkfish.com. Other photos (stand-ins, not the restaurant): trumpet by eekim, CC BY 2.0, Flickr; jazz club by Astro Zhang Yu, CC BY-SA 2.0, Flickr; Central Square from above by Eric Kilby, CC BY-SA 2.0; route 91 bus by 4300streetcar, CC BY 4.0, Wikimedia Commons.</p>
+    <p><a href="https://www.exploretock.com/themadmonkfish">Reservations</a><br><a href="https://www.toasttab.com/tsmonkfish/v2/online-order#!/">Order Online</a><br><a href="https://www.themadmonkfish.com/">Official site</a></p>
+    <p class="credits">Logo and food photos: The Mad Monkfish, from themadmonkfish.com. Other photos (stand-ins, not the restaurant): trumpet by eekim, CC BY 2.0, Flickr; jazz club by Astro Zhang Yu, CC BY-SA 2.0, Flickr; Central Square from above by Eric Kilby, CC BY-SA 2.0; route 91 bus by 4300streetcar, CC BY 4.0, Wikimedia Commons. Handwriting and music type: Petaluma by Steinberg, SIL Open Font License.</p>
     <p class="credits">Unofficial redesign concept. Schedule, menu and hours copied from the current site in December 2026 for the demo.</p>
   </div>
 </footer>
 
-<script src="site.js?v=3"></script>
+<script src="site.js?v=9"></script>
 </body>
 </html>
