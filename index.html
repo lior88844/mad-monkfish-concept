@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Mad Monkfish – redesign concept</title>
+<meta name="description" content="An unofficial redesign concept for The Mad Monkfish, Central Square, Cambridge.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<p class="concept">Unofficial redesign concept, made as a pitch. This is not The Mad Monkfish's website: for real bookings go to <a href="https://www.themadmonkfish.com/">themadmonkfish.com</a>.</p>
+
+<header class="bar">
+  <a class="mark" href="#top">The Mad Monkfish</a>
+  <nav aria-label="Main">
+    <a href="#tonight">Tonight</a>
+    <a href="#jazz">Jazz</a>
+    <a href="#menu">Menu</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <a class="btn btn-small" href="https://www.exploretock.com/themadmonkfish">Reserve</a>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <h1 class="reveal">Sushi, ramen and<br> two sets of jazz.</h1>
+  <div class="hero-text">
+    <p class="lede reveal">A pan-Asian kitchen with a 60-seat jazz room inside, on Mass Ave in Central Square. Live music Wednesday to Sunday.</p>
+    <div class="actions reveal">
+      <a class="btn" href="https://www.exploretock.com/themadmonkfish">Book the Jazz Room</a>
+      <a class="link" href="https://www.toasttab.com/tsmonkfish/v2/online-order#!/">Order takeout</a>
+    </div>
+
+    <!-- THE LIVE THING: tonight, worked out from the visitor's clock -->
+    <article class="tonight reveal" id="tonight" aria-live="polite">
+      <p class="t-date" data-t="date">Tonight</p>
+      <p class="t-act" data-t="act">See the week's line-up below.</p>
+      <p class="t-sets" data-t="sets">Sets at 6:30 and 8:30 pm, Friday to Sunday.</p>
+      <p class="t-count" data-t="count"></p>
+    </article>
+  </div>
+  <figure class="hero-pic">
+    <img src="img/trumpet.jpg" alt="A jazz trumpeter mid-solo, a drum kit behind him" width="1600" height="1200">
+  </figure>
+</section>
+
+<!-- JAZZ PROGRAM -->
+<section class="jazz" id="jazz">
+  <div class="jazz-head">
+    <h2 class="reveal">In the Jazz Baroness Room</h2>
+    <p class="reveal">First set 6:30 to 8:15 pm, second set 8:30 to 10 pm. Wednesdays and Thursdays are ticketed concerts. A $5 fee holds your seat, and all Jazz Room bookings are made online.</p>
+  </div>
+
+  <ol class="program">
+    <li class="row reveal" data-date="2026-12-23">
+      <p class="d"><b>23</b> Dec<br>Wed</p>
+      <div><h3>Camila Quintero Holiday Show</h3><p>Mad Monkfish Concert Series · 7 pm</p></div>
+      <a class="book" href="https://www.exploretock.com/themadmonkfish">Book</a>
+    </li>
+    <li class="row quiet reveal" data-date="2026-12-24">
+      <p class="d"><b>24</b> Dec<br>Thu</p>
+      <div><h3>No music tonight</h3><p>The kitchen is open as usual.</p></div>
+    </li>
+    <li class="row quiet reveal" data-date="2026-12-25">
+      <p class="d"><b>25</b> Dec<br>Fri</p>
+      <div><h3>Closed for Christmas Day</h3><p>See you on the 26th.</p></div>
+    </li>
+    <li class="row reveal" data-date="2026-12-26">
+      <p class="d"><b>26</b> Dec<br>Sat</p>
+      <div><h3>Peter Kontrimas Quartet</h3><p>Two sets, then Joe Musacchia's late-night jam session, then The Midnight Hour with Camila Quintero, midnight to 1 am.</p></div>
+      <a class="book" href="https://www.exploretock.com/themadmonkfish">Book</a>
+    </li>
+    <li class="row reveal" data-date="2026-12-27">
+      <p class="d"><b>27</b> Dec<br>Sun</p>
+      <div><h3>The Mad Monkfish Jazz Orchestra</h3><p>Led by Pete Kenagy.</p></div>
+      <a class="book" href="https://www.exploretock.com/themadmonkfish">Book</a>
+    </li>
+    <li class="row big reveal" data-date="2026-12-31">
+      <p class="d"><b>31</b> Dec<br>Thu</p>
+      <div><h3>New Year's Eve</h3><p>7 pm: Yoko Miwa Trio, music until 8:30. 9 pm: Christine Fawson Quartet, swing to midnight and a glass of prosecco. Every ticket includes the three-course prix fixe.</p></div>
+      <a class="book" href="https://www.eventbrite.com/e/new-years-eve-christine-fawson-quartet-at-the-mad-monkfish-tickets-2004994416272">Tickets</a>
+    </li>
+    <li class="row reveal" data-date="2027-01-02">
+      <p class="d"><b>2</b> Jan<br>Sat</p>
+      <div><h3>Donna Byrne Quartet</h3><p>Two sets.</p></div>
+      <a class="book" href="https://www.exploretock.com/themadmonkfish">Book</a>
+    </li>
+  </ol>
+
+  <article class="feature" data-date="2027-01-20">
+    <figure class="reveal"><img src="img/shani-bar-on.jpg" alt="Concert poster: Shani Bar On, black and white photo framed by coloured shapes" width="1080" height="1350"></figure>
+    <div class="feature-text">
+      <p class="d reveal"><b>20</b> Jan · Wed · 7 to 8:30 pm</p>
+      <h3 class="reveal">Shani Bar On</h3>
+      <p class="reveal">Bassist Shani Bar On leads a quintet in the Mad Monkfish Concert Series.</p>
+      <ul class="lineup reveal">
+        <li>Shani Bar On, bass</li>
+        <li>Ofri Barkan, trumpet</li>
+        <li>Edoardo Donato, alto saxophone</li>
+        <li>Hyunwoo Chung, piano</li>
+        <li>Alejandro Gonzales, drums</li>
+      </ul>
+      <a class="btn reveal" href="https://www.exploretock.com/themadmonkfish">Book a seat</a>
+    </div>
+  </article>
+</section>
+
+<!-- THE ROOM -->
+<section class="room">
+  <figure class="room-pic reveal"><img src="img/club.jpg" alt="A small jazz club at night: grand piano, low lamps, close tables" width="1600" height="1200" loading="lazy"></figure>
+  <div class="room-text">
+    <h2 class="reveal">Sixty seats, steps from the horn.</h2>
+    <p class="reveal">The Jazz Baroness Room sits at the heart of the restaurant. You eat from the full menu while Boston's best players work a few feet away, between MIT and Harvard.</p>
+    <dl class="facts reveal">
+      <div><dt>60</dt><dd>seats in the room</dd></div>
+      <div><dt>$5</dt><dd>holds your seat</dd></div>
+      <div><dt>5</dt><dd>nights of music a week</dd></div>
+    </dl>
+  </div>
+  <figure class="room-pic2 reveal"><img src="img/bass.jpg" alt="Close-up of an upright bass in front of a drummer" width="1600" height="1067" loading="lazy"></figure>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu">
+  <div class="menu-head">
+    <h2 class="reveal">The menu is a set list.</h2>
+    <p class="reveal">Chef Ginger's kitchen plays sushi, Thai classics and ramen, and the odd tune that fits no category. Pick a part of the set.</p>
+  </div>
+
+  <div class="tabs" role="tablist" aria-label="Menu sections">
+    <button role="tab" aria-selected="true" data-tab="notes">Opening Notes</button>
+    <button role="tab" data-tab="soups">Warm-up Soups</button>
+    <button role="tab" data-tab="improv">Noodle Improvisations</button>
+    <button role="tab" data-tab="broth">The Broth Chorus</button>
+    <button role="tab" data-tab="standards">Thai Noodle Standards</button>
+    <button role="tab" data-tab="songbook">Monkfish Songbook</button>
+    <button role="tab" data-tab="rice">Rice Rhythms</button>
+    <button role="tab" data-tab="curry">Curry Variations</button>
+    <button role="tab" data-tab="green">The Green Set</button>
+  </div>
+
+  <div class="menu-body">
+    <div class="panels">
+      <section class="panel" data-panel="notes" aria-label="Opening Notes">
+        <h3>Opening Notes – Zensai</h3>
+        <ul class="dishes">
+          <li><p><b>Spicy Tuna on Crispy Rice</b> <span>19.95</span></p><p>Daikon sprouts, black tobiko, wasabi mayo.</p></li>
+          <li><p><b>Shrimp Tempura</b> <span>14.95</span></p><p>Five golden shrimp, one shishito pepper and green bean tempura sticks.</p></li>
+          <li><p><b>Cranberry Crab Rangoon</b> <span>13.95</span></p><p>Cranberry, crab (kanikama) and cream cheese.</p></li>
+          <li><p><b>Tebasaki Wings (5)</b> <span>11.95</span></p><p>Twice-fried, soy-garlic glazed.</p></li>
+          <li><p><b>Takoyaki (5)</b> <span>12.95</span></p><p>Tonkatsu sauce, Kewpie mayo, bonito flakes.</p></li>
+          <li><p><b>Chive Dumplings (Gui Chai)</b> <span>11.95</span></p><p>Garlic chive, crispy or steamed. Vegan.</p></li>
+          <li><p><b>Fried Calamari</b> <span>14.95</span></p><p>Sriracha-sesame mayo, Maine sea salt and togarashi.</p></li>
+          <li><p><b>Edamame</b> <span>7.95</span></p><p>Vegan, gluten free.</p></li>
+        </ul>
+      </section>
+      <section class="panel" data-panel="soups" aria-label="Warm-up Soups">
+        <h3>Warm-up Soups</h3>
+        <ul class="dishes">
+          <li><p><b>Miso Soup</b> <span>4.75</span></p></li>
+          <li><p><b>Mushroom-Ginger Soup</b> <span>7.95</span></p><p>Shiitake, enoki, scallions, bean sprouts, ginger, vegetable broth. Vegan.</p></li>
+          <li><p><b>Tom Yum Goong</b> <span>8.95</span></p><p>Shrimp, lime, chili jam, galangal, lemongrass, cilantro. Gluten free.</p></li>
+        </ul>
+      </section>
+      <section class="panel" data-panel="improv" aria-label="Noodle Improvisations">
+        <h3>Noodle Improvisations</h3>
+        <ul class="dishes">
+          <li><p><b>Udon Gone Thai</b> <span>26.95</span></p><p>Udon wok-fried in Thai green curry, crowned with crispy shrimp and basil.</p></li>
+          <li><p><b>Dragon's Breath Garlic Noodles</b> <span>28.95</span></p><p>Crispy shrimp, lo mein, spicy garlic sauce. Not recommended on a first date.</p></li>
+          <li><p><b>Tokyo Iron Pan Noodles</b> <span>24.95</span></p><p>Dry-style ramen with chicken, shrimp, egg and bacon on a sizzling pan.</p></li>
+          <li><p><b>Tom Yum Spaghetti</b> <span>29.95</span></p><p>A jazz riff on the Thai soup: shrimp, mussels, calamari, lemongrass.</p></li>
+        </ul>
+      </section>
+      <section class="panel" data-panel="broth" aria-label="The Broth Chorus">
+        <h3>The Broth Chorus</h3>
+        <ul class="dishes">
+          <li><p><b>Shoyu Ramen</b> <span>22</span></p><p>Braised pork belly chāshū, narutomaki, shiitake, marinated egg, shoyu broth.</p></li>
+          <li><p><b>Spicy Miso Pork Ramen</b> <span>23.95</span></p><p>Ground pork, chāshū, sweet corn, kamaboko, spicy miso broth.</p></li>
+          <li><p><b>Beef Noodle Soup</b> <span>19.95</span></p><p>Sliced sirloin, rice noodles, baby Shanghai, rich beef stock.</p></li>
+          <li><p><b>Shrimp Tempura Udon</b> <span>19.95</span></p><p>Shrimp, string bean and shishito tempura, wakame, soy broth.</p></li>
+          <li><p><b>Vegetable Tempura Udon</b> <span>17.95</span></p><p>Sweet potato, broccoli, shishito tempura, garlic oil, soy broth.</p></li>
+        </ul>
+      </section>
+      <section class="panel" data-panel="standards" aria-label="Thai Noodle Standards">
+        <h3>Thai Noodle Standards</h3>
+        <p class="note">Vegetable or tofu 15.95 · Chicken 17.95 · Beef or shrimp 19.95 · Crispy chicken 18.95</p>
+        <ul class="dishes">
+          <li><p><b>Pad Thai</b></p><p>Rice noodles, egg, tofu, crushed peanuts, lime and tamarind. Gluten free.</p></li>
+          <li><p><b>Pad See Ew</b></p><p>Flat noodles, egg, Chinese kale, molasses-soy bean paste.</p></li>
+          <li><p><b>Drunken Noodles</b></p><p>Flat noodles, tomato, bamboo shoots, basil and hot peppers.</p></li>
+        </ul>
+      </section>
+      <section class="panel" data-panel="songbook" aria-label="Monkfish Songbook">
+        <h3>Monkfish Songbook</h3>
+        <p class="note">Comes with jasmine rice.</p>
+        <ul class="dishes">
+          <li><p><b>Cranberry-Teriyaki Salmon</b> <span>27.95</span></p><p>Grilled fresh salmon, cranberry-teriyaki glaze, Chinese kale.</p></li>
+          <li><p><b>Crispy Salmon Cashews</b> <span>24.95</span></p><p>Onion, bell peppers, broccoli and chili jam.</p></li>
+          <li><p><b>Chicken Cashews</b> <span>19.95</span></p><p>Crispy chicken, bell peppers, broccoli and chili jam.</p></li>
+          <li><p><b>Pad Kaprow</b> <span>18.95–19.95</span></p><p>Ground beef or chicken, Thai basil, bird chili heat.</p></li>
+          <li><p><b>Chicken or Pork Katsu Kare</b> <span>19.95</span></p><p>Panko cutlet, Japanese curry, cabbage and carrot salad.</p></li>
+        </ul>
+      </section>
+      <section class="panel" data-panel="rice" aria-label="Rice Rhythms">
+        <h3>Rice Rhythms</h3>
+        <ul class="dishes">
+          <li><p><b>Monkfish Fried Rice</b> <span>18.95</span></p><p>Shrimp, chicken, beef, tofu or veggies, Chinese kale, tomato and egg.</p></li>
+          <li><p><b>Indonesian Fried Rice</b> <span>19.95</span></p><p>Crispy chicken, Indonesian curry paste, black soy, fried egg.</p></li>
+          <li><p><b>Chicken Teriyaki Fried Rice</b> <span>18.95</span></p><p>Grilled chicken, egg, yellow onion, teriyaki.</p></li>
+          <li><p><b>Basil Fried Rice and Fried Egg</b> <span>19.95</span></p><p>Crispy tofu, ground beef or chicken, bird chili and basil.</p></li>
+        </ul>
+      </section>
+      <section class="panel" data-panel="curry" aria-label="Curry Variations">
+        <h3>Curry Variations</h3>
+        <p class="note">Tofu or veggies 17.95 · Chicken 18.95 · Beef or shrimp 19.95 · Crispy chicken 21.95 · Grilled salmon 27.95. With jasmine rice.</p>
+        <ul class="dishes">
+          <li><p><b>Red Curry</b></p><p>String beans, bamboo shoots, broccoli, peppers, basil. Gluten free.</p></li>
+          <li><p><b>Green Curry</b></p><p>String beans, broccoli, bamboo shoots, basil. Gluten free.</p></li>
+          <li><p><b>Yellow Curry</b></p><p>Curry powder, broccoli, onion, tomato, carrots. Gluten free.</p></li>
+          <li><p><b>Masaman Curry</b></p><p>Thai-Malaysian style, sweet potato, onion, peanuts. Gluten free.</p></li>
+        </ul>
+      </section>
+      <section class="panel" data-panel="green" aria-label="The Green Set">
+        <h3>The Green Set – Vegetarian</h3>
+        <ul class="dishes">
+          <li><p><b>Tofu Basil</b> <span>16.95</span></p><p>Fried tofu, vegetables and basil in spicy garlic sauce, jasmine rice.</p></li>
+          <li><p><b>Tofu Katsu Kare</b> <span>17.95</span></p><p>Panko tofu, curry sauce, cabbage salad, jasmine rice.</p></li>
+          <li><p><b>Mushroom Soba</b> <span>18.95</span></p><p>Enoki, shiitake and oyster mushrooms, fried tofu, soba. Vegan.</p></li>
+        </ul>
+      </section>
+    </div>
+    <div class="menu-pics">
+      <figure class="reveal"><img src="img/ramen2.jpg" alt="A bowl of spicy miso ramen with seaweed and scallions" width="1600" height="1200" loading="lazy"></figure>
+      <figure class="reveal"><img src="img/nigiri.jpg" alt="A single piece of salmon nigiri" width="1600" height="1067" loading="lazy"></figure>
+    </div>
+  </div>
+  <p class="menu-foot">Prices from the dinner menu. Parties of six or more add 18% gratuity, ten or more 20%. Lunch, bar and catering menus are also served.</p>
+</section>
+
+<!-- VISIT -->
+<section class="visit" id="visit">
+  <div class="visit-text">
+    <h2 class="reveal">524 Mass Ave, Central Square.</h2>
+    <p class="reveal">Between MIT and Harvard, a short walk from the Central stop on the Red Line.</p>
+    <table class="hours reveal">
+      <caption>Opening hours</caption>
+      <tr><th scope="row">Monday to Thursday</th><td>11:30 am – 10 pm</td></tr>
+      <tr><th scope="row">Friday and Saturday</th><td>11:30 am – 1 am</td></tr>
+      <tr><th scope="row">Sunday</th><td>12 pm – 10 pm</td></tr>
+    </table>
+    <p class="reveal">Street parking, the Green Street Garage, and the public lot next to H Mart at Norfolk Street and Bishop Allen Drive.</p>
+    <p class="contact reveal"><a href="tel:+16174412116">617-441-2116</a><br><a href="mailto:hello@themadmonkfish.com">hello@themadmonkfish.com</a></p>
+    <a class="btn btn-ink reveal" href="https://www.google.com/maps/search/524+Massachusetts+Avenue+Cambridge+MA+02139">Get directions</a>
+  </div>
+  <figure class="visit-pic reveal"><img src="img/above.jpg" alt="Central Square seen from above: Mass Ave, crosswalks and brick buildings" width="1600" height="1071" loading="lazy"></figure>
+  <figure class="visit-pic2 reveal"><img src="img/bus.jpg" alt="An MBTA bus marked Central crossing Massachusetts Avenue at night" width="1600" height="1067" loading="lazy"></figure>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p class="foot-name">The Mad Monkfish</p>
+  <p class="foot-line">Our fish is so fresh, it blows its own horn.</p>
+  <div class="foot-cols">
+    <p><a href="https://www.exploretock.com/themadmonkfish">Reservations</a><br><a href="https://www.toasttab.com/tsmonkfish/v2/online-order#!/">Order online</a><br><a href="https://www.themadmonkfish.com/">Official site</a></p>
+    <p class="credits">Photos (stand-ins, not the restaurant): trumpet by eekim, upright bass by chocolatedazzles, both CC BY 2.0, Flickr; jazz club by Astro Zhang Yu, CC BY-SA 2.0, Flickr; ramen by avlxyz, CC BY-SA 2.0, Flickr; nigiri by Tim Reckmann, CC BY 2.0; Central Square from above by Eric Kilby, CC BY-SA 2.0; route 91 bus by 4300streetcar, CC BY 4.0, all Wikimedia Commons. Concert poster: original artwork.</p>
+    <p class="credits">Unofficial redesign concept. Schedule, menu and hours copied from the current site in December 2026 for the demo.</p>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
